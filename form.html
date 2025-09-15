@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frames Example - Intro, Form, Thank You</title>
+  <style>
+    body, html {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      width: 100%;
+    }
+    .container {
+      display: grid;
+      grid-template-rows: 30% 70%;
+      height: 100vh;
+    }
+    .top-frame {
+      border: 1px solid #333;
+    }
+    .bottom-frames {
+      display: grid;
+      grid-template-columns: 50% 50%;
+    }
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: 1px solid #333;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top-frame">
+      <iframe src="list.html" title="Intro Page"></iframe>
+    </div>
+    <div class="bottom-frames">
+      <iframe src="form2.html" title="Basic Data Form"></iframe>
+      <iframe src="classtable.html" title="Thank You Text"></iframe>
+    </div>
+  </div>
+</body>
+</html>
